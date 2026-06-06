@@ -1,0 +1,380 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="MarladonaTheme.uss" />
+    <Style src="MainMenu.uss" />
+    <ui:VisualElement name="root" class="root">
+
+        <!--  HOME  -->
+        <ui:VisualElement name="screen-home" class="screen">
+            <ui:VisualElement class="home">
+                <ui:VisualElement class="home__brand">
+                    <ui:VisualElement name="logoBig" class="logo-big" />
+                    <ui:VisualElement class="home__word">
+                        <ui:Label text="MARL-ADONA" class="wordmark" />
+                        <ui:VisualElement name="wordUnderline" class="word-underline" />
+                        <ui:Label text="MULTI-AGENT RL SOCCER   ·   GRAND ARENA" class="tagline" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="mode-row">
+                    <ui:Button name="btnWatch" class="mode-btn mode-watch">
+                        <ui:Label text="01" class="mode-num" picking-mode="Ignore" />
+                        <ui:VisualElement class="mode-icon icon ic-monitor" picking-mode="Ignore" />
+                        <ui:Label text="WATCH AI MATCH" class="mode-title" picking-mode="Ignore" />
+                        <ui:Label text="Two trained AI teams battle. Pick models, camera and speed." class="mode-desc" picking-mode="Ignore" />
+                        <ui:Label text="3 QUICK STEPS" class="mode-foot" picking-mode="Ignore" />
+                    </ui:Button>
+                    <ui:Button name="btnPlay" class="mode-btn mode-self">
+                        <ui:Label text="02" class="mode-num" picking-mode="Ignore" />
+                        <ui:VisualElement class="mode-icon icon ic-gamepad" picking-mode="Ignore" />
+                        <ui:Label text="PLAY YOURSELF" class="mode-title" picking-mode="Ignore" />
+                        <ui:Label text="1 or 2 humans take the pitch against the AI." class="mode-desc" picking-mode="Ignore" />
+                        <ui:Label text="3 QUICK STEPS" class="mode-foot" picking-mode="Ignore" />
+                    </ui:Button>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="home__foot">
+                    <ui:Button name="quit" class="btn btn-ghost btn-quit">
+                        <ui:VisualElement class="btn__icon ic-power" picking-mode="Ignore" />
+                        <ui:Label text="Quit" class="btn__label" picking-mode="Ignore" />
+                    </ui:Button>
+                    <ui:Label name="homeStatus" text="" class="home-status" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!--  WATCH · STEP A : ENVIRONMENT  -->
+        <ui:VisualElement name="screen-watch-a" class="screen">
+            <ui:VisualElement class="wiz">
+                <ui:VisualElement class="wiz-head">
+                    <ui:VisualElement class="wiz-head__main">
+                        <ui:VisualElement class="kicker-row">
+                            <ui:VisualElement class="icon icon-16 ic-monitor" />
+                            <ui:Label text="WATCH · AI MATCH" class="wiz-kicker c-orange" />
+                        </ui:VisualElement>
+                        <ui:Label text="Arena Setup" class="wiz-title" />
+                        <ui:Label text="Choose the field, camera angle and match speed." class="wiz-sub" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="wiz-head__meta">
+                        <ui:Label text="STEP 01 / 03" class="step-counter" />
+                        <ui:VisualElement class="pips">
+                            <ui:VisualElement class="pip pip--on" /><ui:VisualElement class="pip" /><ui:VisualElement class="pip" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="wiz-body">
+                    <ui:VisualElement class="opt-row">
+                        <ui:VisualElement class="col">
+                            <ui:VisualElement class="field-row"><ui:VisualElement class="icon icon-16 ic-layout" /><ui:Label text="ENVIRONMENT" class="field-label" /></ui:VisualElement>
+                            <ui:DropdownField name="env" class="dd" />
+                            <ui:Label text="2 v 2 uses one model per team. 5 v 5 uses a model per role." class="hint" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="col">
+                            <ui:VisualElement class="field-row"><ui:VisualElement class="icon icon-16 ic-video" /><ui:Label text="CAMERA VIEW" class="field-label" /></ui:VisualElement>
+                            <ui:DropdownField name="camera" class="dd" />
+                            <ui:Label text="How you watch the match unfold." class="hint" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="col">
+                            <ui:VisualElement class="field-row"><ui:VisualElement class="icon icon-16 ic-gauge" /><ui:Label text="MATCH SPEED" class="field-label" /></ui:VisualElement>
+                            <ui:DropdownField name="speed" class="dd" />
+                            <ui:Label text="Run the simulation faster to see more games." class="hint" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="wiz-foot">
+                    <ui:Button name="wA-back" class="btn btn-ghost"><ui:VisualElement class="btn__icon ic-arrow-left" picking-mode="Ignore" /><ui:Label text="Back" class="btn__label" picking-mode="Ignore" /></ui:Button>
+                    <ui:Button name="wA-next" class="btn btn-next"><ui:Label text="Next" class="btn__label" picking-mode="Ignore" /><ui:VisualElement class="btn__icon ic-chevron" picking-mode="Ignore" /></ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!--  WATCH · STEP B : TEAMS  -->
+        <ui:VisualElement name="screen-watch-b" class="screen">
+            <ui:VisualElement class="wiz wiz-wide">
+                <ui:VisualElement class="wiz-head">
+                    <ui:VisualElement class="wiz-head__main">
+                        <ui:VisualElement class="kicker-row">
+                            <ui:VisualElement class="icon icon-16 ic-monitor" />
+                            <ui:Label text="WATCH · AI MATCH" class="wiz-kicker c-orange" />
+                        </ui:VisualElement>
+                        <ui:Label text="Team Loadout" class="wiz-title" />
+                        <ui:Label text="Set observability and the trained models for each side." class="wiz-sub" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="wiz-head__meta">
+                        <ui:Label text="STEP 02 / 03" class="step-counter" />
+                        <ui:VisualElement class="pips">
+                            <ui:VisualElement class="pip" /><ui:VisualElement class="pip pip--on" /><ui:VisualElement class="pip" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="wiz-body teams">
+                    <ui:VisualElement class="card team team-blue">
+                        <ui:Label text="BLUE" class="team-title blue" />
+                        <ui:VisualElement class="field-row"><ui:VisualElement class="icon icon-16 ic-eye" /><ui:Label text="OBSERVABILITY" class="field-label" /></ui:VisualElement>
+                        <ui:DropdownField name="blueObs" class="dd" />
+                        <ui:Label text="MODELS" class="section" />
+                        <ui:VisualElement name="blueTeamGroup">
+                            <ui:Label text="Team (all players)" class="field-label" />
+                            <ui:DropdownField name="blueTeam" class="dd" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="blueRolesGroup">
+                            <ui:Label text="Goalie" class="field-label" /><ui:DropdownField name="blueGoalie" class="dd" />
+                            <ui:Label text="Defender" class="field-label" /><ui:DropdownField name="blueDefender" class="dd" />
+                            <ui:Label text="Striker" class="field-label" /><ui:DropdownField name="blueStriker" class="dd" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:Label text="VS" class="vs" />
+
+                    <ui:VisualElement class="card team team-purple">
+                        <ui:Label text="PURPLE" class="team-title purple" />
+                        <ui:VisualElement class="field-row"><ui:VisualElement class="icon icon-16 ic-eye" /><ui:Label text="OBSERVABILITY" class="field-label" /></ui:VisualElement>
+                        <ui:DropdownField name="purpleObs" class="dd" />
+                        <ui:Label text="MODELS" class="section" />
+                        <ui:VisualElement name="purpleTeamGroup">
+                            <ui:Label text="Team (all players)" class="field-label" />
+                            <ui:DropdownField name="purpleTeam" class="dd" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="purpleRolesGroup">
+                            <ui:Label text="Goalie" class="field-label" /><ui:DropdownField name="purpleGoalie" class="dd" />
+                            <ui:Label text="Defender" class="field-label" /><ui:DropdownField name="purpleDefender" class="dd" />
+                            <ui:Label text="Striker" class="field-label" /><ui:DropdownField name="purpleStriker" class="dd" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="wiz-foot">
+                    <ui:Button name="wB-back" class="btn btn-ghost"><ui:VisualElement class="btn__icon ic-arrow-left" picking-mode="Ignore" /><ui:Label text="Back" class="btn__label" picking-mode="Ignore" /></ui:Button>
+                    <ui:Button name="wB-next" class="btn btn-next"><ui:Label text="Next" class="btn__label" picking-mode="Ignore" /><ui:VisualElement class="btn__icon ic-chevron" picking-mode="Ignore" /></ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!--  WATCH · STEP C : SUMMARY  -->
+        <ui:VisualElement name="screen-watch-c" class="screen">
+            <ui:VisualElement class="wiz">
+                <ui:VisualElement class="wiz-head wiz-head--accent">
+                    <ui:VisualElement class="wiz-head__main">
+                        <ui:VisualElement class="kicker-row">
+                            <ui:VisualElement class="icon icon-16 ic-monitor" />
+                            <ui:Label text="WATCH · AI MATCH" class="wiz-kicker c-orange" />
+                        </ui:VisualElement>
+                        <ui:Label text="Kickoff" class="wiz-title" />
+                        <ui:Label text="Review your match and start the show." class="wiz-sub" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="wiz-head__meta">
+                        <ui:Label text="STEP 03 / 03" class="step-counter" />
+                        <ui:VisualElement class="pips">
+                            <ui:VisualElement class="pip" /><ui:VisualElement class="pip" /><ui:VisualElement class="pip pip--on" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="wiz-body">
+                    <ui:VisualElement class="card summary-card">
+                        <ui:Label text="MATCH SUMMARY" class="card-title" />
+                        <ui:VisualElement name="summaryGrid" class="summary-grid" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="wiz-foot">
+                    <ui:Button name="wC-back" class="btn btn-ghost"><ui:VisualElement class="btn__icon ic-arrow-left" picking-mode="Ignore" /><ui:Label text="Back" class="btn__label" picking-mode="Ignore" /></ui:Button>
+                    <ui:Button name="play" class="btn btn-start"><ui:VisualElement class="btn__icon ic-play" picking-mode="Ignore" /><ui:Label text="START MATCH" class="btn__label" picking-mode="Ignore" /></ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!--  PLAY · STEP A : PLAYERS  -->
+        <ui:VisualElement name="screen-play-a" class="screen">
+            <ui:VisualElement class="wiz wiz-wide">
+                <ui:VisualElement class="wiz-head">
+                    <ui:VisualElement class="wiz-head__main">
+                        <ui:VisualElement class="kicker-row">
+                            <ui:VisualElement class="icon icon-16 ic-gamepad" />
+                            <ui:Label text="PLAY · YOURSELF" class="wiz-kicker c-cyan" />
+                        </ui:VisualElement>
+                        <ui:Label text="Squad Setup" class="wiz-title" />
+                        <ui:Label text="Players, field, camera and which models the AI uses." class="wiz-sub" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="wiz-head__meta">
+                        <ui:Label text="STEP 01 / 04" class="step-counter" />
+                        <ui:VisualElement class="pips">
+                            <ui:VisualElement class="pip pip--on" /><ui:VisualElement class="pip" /><ui:VisualElement class="pip" /><ui:VisualElement class="pip" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="wiz-body">
+                    <ui:VisualElement class="opt-row">
+                        <ui:VisualElement class="col">
+                            <ui:VisualElement class="field-row"><ui:VisualElement class="icon icon-16 ic-users" /><ui:Label text="PLAYERS" class="field-label" /></ui:VisualElement>
+                            <ui:DropdownField name="playerCount" class="dd" />
+                            <ui:Label text="Each player picks a side on the next step." class="hint" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="col">
+                            <ui:VisualElement class="field-row"><ui:VisualElement class="icon icon-16 ic-layout" /><ui:Label text="ENVIRONMENT" class="field-label" /></ui:VisualElement>
+                            <ui:DropdownField name="envSelf" class="dd" />
+                            <ui:Label text="2 v 2 is the quickest way to jump in." class="hint" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="col">
+                            <ui:VisualElement class="field-row"><ui:VisualElement class="icon icon-16 ic-video" /><ui:Label text="CAMERA" class="field-label" /></ui:VisualElement>
+                            <ui:DropdownField name="camSelf" class="dd" />
+                            <ui:Label text="First person follows your player (split-screen for two)." class="hint" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="wiz-foot">
+                    <ui:Button name="pA-back" class="btn btn-ghost"><ui:VisualElement class="btn__icon ic-arrow-left" picking-mode="Ignore" /><ui:Label text="Back" class="btn__label" picking-mode="Ignore" /></ui:Button>
+                    <ui:Button name="pA-next" class="btn btn-next-cyan"><ui:Label text="Next" class="btn__label" picking-mode="Ignore" /><ui:VisualElement class="btn__icon ic-chevron" picking-mode="Ignore" /></ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!--  PLAY · STEP B : DEVICES  -->
+        <ui:VisualElement name="screen-play-b" class="screen">
+            <ui:VisualElement class="wiz">
+                <ui:VisualElement class="wiz-head">
+                    <ui:VisualElement class="wiz-head__main">
+                        <ui:VisualElement class="kicker-row">
+                            <ui:VisualElement class="icon icon-16 ic-gamepad" />
+                            <ui:Label text="PLAY · YOURSELF" class="wiz-kicker c-cyan" />
+                        </ui:VisualElement>
+                        <ui:Label text="Controls" class="wiz-title" />
+                        <ui:Label text="Assign a device to each player." class="wiz-sub" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="wiz-head__meta">
+                        <ui:Label text="STEP 02 / 04" class="step-counter" />
+                        <ui:VisualElement class="pips">
+                            <ui:VisualElement class="pip" /><ui:VisualElement class="pip pip--on" /><ui:VisualElement class="pip" /><ui:VisualElement class="pip" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="wiz-body">
+                    <ui:VisualElement class="player-row">
+                        <ui:VisualElement name="p1card" class="card player-card p1">
+                            <ui:Label text="PLAYER 1" class="team-title p1-title" />
+                            <ui:VisualElement class="field-row"><ui:VisualElement class="icon icon-16 ic-swords" /><ui:Label text="TEAM" class="field-label" /></ui:VisualElement>
+                            <ui:DropdownField name="p1team" class="dd" />
+                            <ui:VisualElement class="field-row"><ui:VisualElement class="icon icon-16 ic-keyboard" /><ui:Label text="CONTROLLER / KEYS" class="field-label" /></ui:VisualElement>
+                            <ui:DropdownField name="p1device" class="dd" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="p2card" class="card player-card p2">
+                            <ui:Label text="PLAYER 2" class="team-title p2-title" />
+                            <ui:VisualElement class="field-row"><ui:VisualElement class="icon icon-16 ic-swords" /><ui:Label text="TEAM" class="field-label" /></ui:VisualElement>
+                            <ui:DropdownField name="p2team" class="dd" />
+                            <ui:VisualElement class="field-row"><ui:VisualElement class="icon icon-16 ic-keyboard" /><ui:Label text="CONTROLLER / KEYS" class="field-label" /></ui:VisualElement>
+                            <ui:DropdownField name="p2device" class="dd" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:Label name="deviceStatus" text="" class="device-status" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="wiz-foot">
+                    <ui:Button name="pB-back" class="btn btn-ghost"><ui:VisualElement class="btn__icon ic-arrow-left" picking-mode="Ignore" /><ui:Label text="Back" class="btn__label" picking-mode="Ignore" /></ui:Button>
+                    <ui:Button name="pB-next" class="btn btn-next-cyan"><ui:Label text="Next" class="btn__label" picking-mode="Ignore" /><ui:VisualElement class="btn__icon ic-chevron" picking-mode="Ignore" /></ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!--  PLAY · STEP LOADOUT : AI MODELS PER TEAM  -->
+        <ui:VisualElement name="screen-play-loadout" class="screen">
+            <ui:VisualElement class="wiz wiz-wide">
+                <ui:VisualElement class="wiz-head">
+                    <ui:VisualElement class="wiz-head__main">
+                        <ui:VisualElement class="kicker-row">
+                            <ui:VisualElement class="icon icon-16 ic-gamepad" />
+                            <ui:Label text="PLAY · YOURSELF" class="wiz-kicker c-cyan" />
+                        </ui:VisualElement>
+                        <ui:Label text="AI Loadout" class="wiz-title" />
+                        <ui:Label text="Set observability and the trained models the AI will use for each side." class="wiz-sub" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="wiz-head__meta">
+                        <ui:Label text="STEP 03 / 04" class="step-counter" />
+                        <ui:VisualElement class="pips">
+                            <ui:VisualElement class="pip" /><ui:VisualElement class="pip" /><ui:VisualElement class="pip pip--on" /><ui:VisualElement class="pip" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="wiz-body teams">
+                    <ui:VisualElement class="card team team-blue">
+                        <ui:Label text="BLUE" class="team-title blue" />
+                        <ui:VisualElement class="field-row"><ui:VisualElement class="icon icon-16 ic-eye" /><ui:Label text="OBSERVABILITY" class="field-label" /></ui:VisualElement>
+                        <ui:DropdownField name="selfBlueObs" class="dd" />
+                        <ui:Label text="MODELS" class="section" />
+                        <ui:VisualElement name="selfBlueTeamGroup">
+                            <ui:Label text="Team (all AI players)" class="field-label" />
+                            <ui:DropdownField name="selfBlueTeam" class="dd" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="selfBlueRolesGroup">
+                            <ui:Label text="Goalie" class="field-label" /><ui:DropdownField name="selfBlueGoalie" class="dd" />
+                            <ui:Label text="Defender" class="field-label" /><ui:DropdownField name="selfBlueDefender" class="dd" />
+                            <ui:Label text="Striker" class="field-label" /><ui:DropdownField name="selfBlueStriker" class="dd" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:Label text="VS" class="vs" />
+
+                    <ui:VisualElement class="card team team-purple">
+                        <ui:Label text="PURPLE" class="team-title purple" />
+                        <ui:VisualElement class="field-row"><ui:VisualElement class="icon icon-16 ic-eye" /><ui:Label text="OBSERVABILITY" class="field-label" /></ui:VisualElement>
+                        <ui:DropdownField name="selfPurpleObs" class="dd" />
+                        <ui:Label text="MODELS" class="section" />
+                        <ui:VisualElement name="selfPurpleTeamGroup">
+                            <ui:Label text="Team (all AI players)" class="field-label" />
+                            <ui:DropdownField name="selfPurpleTeam" class="dd" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="selfPurpleRolesGroup">
+                            <ui:Label text="Goalie" class="field-label" /><ui:DropdownField name="selfPurpleGoalie" class="dd" />
+                            <ui:Label text="Defender" class="field-label" /><ui:DropdownField name="selfPurpleDefender" class="dd" />
+                            <ui:Label text="Striker" class="field-label" /><ui:DropdownField name="selfPurpleStriker" class="dd" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="wiz-foot">
+                    <ui:Button name="pL-back" class="btn btn-ghost"><ui:VisualElement class="btn__icon ic-arrow-left" picking-mode="Ignore" /><ui:Label text="Back" class="btn__label" picking-mode="Ignore" /></ui:Button>
+                    <ui:Button name="pL-next" class="btn btn-next-cyan"><ui:Label text="Next" class="btn__label" picking-mode="Ignore" /><ui:VisualElement class="btn__icon ic-chevron" picking-mode="Ignore" /></ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!--  PLAY · STEP C : CHEAT SHEET  -->
+        <ui:VisualElement name="screen-play-c" class="screen">
+            <ui:VisualElement class="wiz">
+                <ui:VisualElement class="wiz-head wiz-head--accent">
+                    <ui:VisualElement class="wiz-head__main">
+                        <ui:VisualElement class="kicker-row">
+                            <ui:VisualElement class="icon icon-16 ic-gamepad" />
+                            <ui:Label text="PLAY · YOURSELF" class="wiz-kicker c-cyan" />
+                        </ui:VisualElement>
+                        <ui:Label text="How To Play" class="wiz-title" />
+                        <ui:Label text="Your controls for this match. Take the pitch." class="wiz-sub" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="wiz-head__meta">
+                        <ui:Label text="STEP 04 / 04" class="step-counter" />
+                        <ui:VisualElement class="pips">
+                            <ui:VisualElement class="pip" /><ui:VisualElement class="pip" /><ui:VisualElement class="pip" /><ui:VisualElement class="pip pip--on" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="wiz-body">
+                    <ui:VisualElement class="card controls-card">
+                        <ui:VisualElement name="ctrlGrid" class="ctrl-grid" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="wiz-foot">
+                    <ui:Button name="pC-back" class="btn btn-ghost"><ui:VisualElement class="btn__icon ic-arrow-left" picking-mode="Ignore" /><ui:Label text="Back" class="btn__label" picking-mode="Ignore" /></ui:Button>
+                    <ui:Button name="startSelf" class="btn btn-start-cyan"><ui:VisualElement class="btn__icon ic-play" picking-mode="Ignore" /><ui:Label text="START MATCH" class="btn__label" picking-mode="Ignore" /></ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

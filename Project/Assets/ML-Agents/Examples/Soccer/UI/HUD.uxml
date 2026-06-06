@@ -1,0 +1,236 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="MarladonaTheme.uss" />
+    <Style src="MainMenu.uss" />
+    <Style src="HUD.uss" />
+    <ui:VisualElement name="hud-root" class="root hud-root" picking-mode="Ignore">
+
+        <!--  top bar: controls (left) · scoreboard (center)  -->
+        <ui:VisualElement name="topLeft" class="top-left">
+            <ui:Button name="menuBtn" class="hud-btn hud-btn--danger">
+                <ui:VisualElement class="hud-ic ic-power" picking-mode="Ignore" />
+                <ui:Label text="END GAME" class="hud-btn__label" picking-mode="Ignore" />
+            </ui:Button>
+            <ui:Button name="camBtn" class="hud-btn hud-btn--accent">
+                <ui:VisualElement class="hud-ic ic-video" picking-mode="Ignore" />
+                <ui:Label name="camLabel" text="BROADCAST" class="hud-btn__label" picking-mode="Ignore" />
+            </ui:Button>
+            <ui:Button name="fpBtn" class="hud-btn hud-btn--ghost">
+                <ui:VisualElement class="hud-ic ic-gamepad" picking-mode="Ignore" />
+                <ui:Label name="fpLabel" text="1ST PERSON" class="hud-btn__label" picking-mode="Ignore" />
+            </ui:Button>
+            <ui:Button name="speedBtn" class="hud-btn hud-btn--ghost hud-btn--speed">
+                <ui:VisualElement class="hud-ic ic-gauge" picking-mode="Ignore" />
+                <ui:Label name="speedLabel" text="1X" class="hud-btn__label hud-btn__label--mono" picking-mode="Ignore" />
+            </ui:Button>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="scoreboard" class="scoreboard">
+            <ui:VisualElement class="sb-team sb-blue">
+                <ui:Label name="blueName" text="BLUE" class="sb-name" />
+                <ui:Label name="blueScore" text="0" class="sb-score" />
+            </ui:VisualElement>
+            <ui:VisualElement class="sb-center">
+                <ui:Label name="matchTimer" text="00:00" class="sb-timer" />
+                <ui:Label name="matchInfo" text="" class="sb-info" />
+            </ui:VisualElement>
+            <ui:VisualElement class="sb-team sb-purple">
+                <ui:Label name="purpleScore" text="0" class="sb-score" />
+                <ui:Label name="purpleName" text="PURPLE" class="sb-name" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- possession bar under the scoreboard -->
+        <ui:VisualElement name="possWrap" class="poss-wrap">
+            <ui:Label name="possBluePct" text="50%" class="poss-pct poss-pct--blue" />
+            <ui:VisualElement name="possBar" class="poss-bar">
+                <ui:VisualElement name="possBlueFill" class="poss-fill poss-fill--blue" />
+                <ui:VisualElement name="possPurpleFill" class="poss-fill poss-fill--purple" />
+            </ui:VisualElement>
+            <ui:Label name="possPurplePct" text="50%" class="poss-pct poss-pct--purple" />
+        </ui:VisualElement>
+
+        <!--  right column: event feed  -->
+        <ui:VisualElement name="eventPanel" class="event-panel">
+            <ui:VisualElement class="panel-head">
+                <ui:VisualElement class="hud-ic ic-info" picking-mode="Ignore" />
+                <ui:Label text="MATCH FEED" class="panel-title" />
+            </ui:VisualElement>
+            <ui:Label name="eventFeed" text="" class="event-feed" />
+        </ui:VisualElement>
+
+        <!--  bottom-right: minimap  -->
+        <ui:VisualElement name="minimapPanel" class="minimap-panel">
+            <ui:VisualElement class="panel-head">
+                <ui:VisualElement class="hud-ic ic-layout" picking-mode="Ignore" />
+                <ui:Label text="TACTICAL" class="panel-title" />
+            </ui:VisualElement>
+            <ui:VisualElement name="minimap" class="minimap" />
+        </ui:VisualElement>
+
+        <!--  goal banner (hidden)  -->
+        <ui:VisualElement name="goalBanner" class="goal-banner" picking-mode="Ignore">
+            <ui:Label name="goalMain" text="GOAL" class="goal-main" />
+            <ui:Label name="goalSub" text="" class="goal-sub" />
+        </ui:VisualElement>
+
+        <!--  match details overlay (END GAME) — fullscreen, tabbed, MainMenu style  -->
+        <ui:VisualElement name="detailsOverlay" class="results-screen">
+
+            <!-- Brand header band -->
+            <ui:VisualElement class="results-head">
+                <ui:VisualElement class="results-head__left">
+                    <ui:VisualElement class="results-kicker-row">
+                        <ui:VisualElement class="results-ic results-ic--accent ic-monitor" />
+                        <ui:Label text="FULL TIME  ·  SHOWDOWN" class="results-kicker" />
+                    </ui:VisualElement>
+                    <ui:Label text="Match Summary" class="results-title" />
+                    <ui:Label name="detailsMeta" text="" class="results-sub" />
+                </ui:VisualElement>
+                <ui:VisualElement class="results-head__brand">
+                    <ui:Label text="MARL-ADONA" class="results-brand" />
+                    <ui:VisualElement class="results-brand-line" />
+                    <ui:Label text="MULTI-AGENT RL SOCCER" class="results-brand-sub" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Tab strip -->
+            <ui:VisualElement class="results-tabs">
+                <ui:Button name="tabOverviewBtn" class="results-tab results-tab--active">
+                    <ui:VisualElement class="results-tab-ic ic-info" picking-mode="Ignore" />
+                    <ui:Label text="OVERVIEW" class="results-tab-label" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="tabAgentsBtn" class="results-tab">
+                    <ui:VisualElement class="results-tab-ic ic-users" picking-mode="Ignore" />
+                    <ui:Label text="AGENTS" class="results-tab-label" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="tabTimelineBtn" class="results-tab">
+                    <ui:VisualElement class="results-tab-ic ic-clock" picking-mode="Ignore" />
+                    <ui:Label text="TIMELINE" class="results-tab-label" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="tabHeatmapsBtn" class="results-tab">
+                    <ui:VisualElement class="results-tab-ic ic-layout" picking-mode="Ignore" />
+                    <ui:Label text="HEATMAPS" class="results-tab-label" picking-mode="Ignore" />
+                </ui:Button>
+            </ui:VisualElement>
+
+            <!--  TAB: OVERVIEW  -->
+            <ui:ScrollView name="tabOverview" class="results-scroll results-tab-content" mode="Vertical">
+                <ui:VisualElement class="results-content">
+                    <ui:VisualElement class="res-hero">
+                        <ui:VisualElement class="res-team-panel res-team-panel--blue">
+                            <ui:Label text="BLUE" class="res-team-name res-team-name--blue" />
+                            <ui:Label name="dBlueScore" text="0" class="res-team-score res-team-score--blue" />
+                        </ui:VisualElement>
+                        <ui:Label text="—" class="res-vs" />
+                        <ui:VisualElement class="res-team-panel res-team-panel--purple">
+                            <ui:Label text="PURPLE" class="res-team-name res-team-name--purple" />
+                            <ui:Label name="dPurpleScore" text="0" class="res-team-score res-team-score--purple" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="res-card">
+                        <ui:VisualElement class="res-card-head">
+                            <ui:VisualElement class="results-ic ic-gauge" />
+                            <ui:Label text="POSSESSION" class="res-card-title" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="res-poss-row">
+                            <ui:Label name="dPossBluePct" text="50%" class="res-poss-pct res-poss-pct--blue" />
+                            <ui:VisualElement class="res-poss-track">
+                                <ui:VisualElement name="dPossBlueFill" class="res-poss-fill res-poss-fill--blue" />
+                                <ui:VisualElement name="dPossPurpleFill" class="res-poss-fill res-poss-fill--purple" />
+                            </ui:VisualElement>
+                            <ui:Label name="dPossPurplePct" text="50%" class="res-poss-pct res-poss-pct--purple" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="res-card">
+                        <ui:VisualElement class="res-card-head">
+                            <ui:VisualElement class="results-ic ic-swords" />
+                            <ui:Label text="HEAD TO HEAD" class="res-card-title" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="dH2hList" class="d-h2h" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="res-card">
+                        <ui:VisualElement class="res-card-head">
+                            <ui:VisualElement class="results-ic ic-info" />
+                            <ui:Label text="MATCH INFO" class="res-card-title" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="dMatchInfo" class="d-info-grid" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:ScrollView>
+
+            <!--  TAB: AGENTS  -->
+            <ui:ScrollView name="tabAgents" class="results-scroll results-tab-content" mode="Vertical">
+                <ui:VisualElement class="results-content">
+                    <ui:VisualElement class="res-card res-card--blue">
+                        <ui:VisualElement class="res-card-head">
+                            <ui:Label text="BLUE  ·  AGENT STATS" class="res-card-title res-card-title--blue" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="dBlueAgents" class="d-agents" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="res-card res-card--purple">
+                        <ui:VisualElement class="res-card-head">
+                            <ui:Label text="PURPLE  ·  AGENT STATS" class="res-card-title res-card-title--purple" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="dPurpleAgents" class="d-agents" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:ScrollView>
+
+            <!--  TAB: TIMELINE  -->
+            <ui:ScrollView name="tabTimeline" class="results-scroll results-tab-content" mode="Vertical">
+                <ui:VisualElement class="results-content">
+                    <ui:VisualElement class="res-card">
+                        <ui:VisualElement class="res-card-head">
+                            <ui:VisualElement class="results-ic ic-clock" />
+                            <ui:Label text="MATCH TIMELINE" class="res-card-title" />
+                            <ui:Label name="dTimelineCount" text="" class="res-card-tag" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="dTimeline" class="d-timeline" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:ScrollView>
+
+            <!--  TAB: HEATMAPS  -->
+            <ui:ScrollView name="tabHeatmaps" class="results-scroll results-tab-content" mode="Vertical">
+                <ui:VisualElement class="results-content">
+                    <ui:VisualElement class="res-card">
+                        <ui:VisualElement class="res-card-head">
+                            <ui:VisualElement class="results-ic ic-layout" />
+                            <ui:Label text="POSITIONAL HEATMAPS" class="res-card-title" />
+                        </ui:VisualElement>
+                        <ui:Label text="BALL" class="res-heat-sub" />
+                        <ui:VisualElement name="dBallHeat" class="d-heat-row" />
+                        <ui:Label text="AGENTS" class="res-heat-sub" />
+                        <ui:VisualElement name="dAgentHeats" class="d-heat-row" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:ScrollView>
+
+            <!-- Sticky footer with CTA -->
+            <ui:VisualElement class="results-foot">
+                <ui:Label text="Match recorded to disk — find the JSON in your Showdown logs folder." class="results-foot-hint" />
+                <ui:Button name="detailsReturn" class="btn btn-start results-cta">
+                    <ui:VisualElement class="btn__icon ic-arrow-left" picking-mode="Ignore" />
+                    <ui:Label text="RETURN TO MAIN MENU" class="btn__label" picking-mode="Ignore" />
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!--  stats overlay (F1)  -->
+        <ui:VisualElement name="statsOverlay" class="stats-overlay">
+            <ui:VisualElement class="stats-card">
+                <ui:Label text="MATCH STATISTICS" class="stats-title" />
+                <ui:VisualElement class="stats-heads">
+                    <ui:Label text="BLUE" class="stats-head stats-head--blue" />
+                    <ui:Label text="PURPLE" class="stats-head stats-head--purple" />
+                </ui:VisualElement>
+                <ui:Label name="statsContent" text="" class="stats-content" />
+                <ui:Label text="Press  F1  to close" class="stats-hint" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

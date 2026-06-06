@@ -1,0 +1,69 @@
+/*
+   MARL-ADONA — Theme tokens  (Direction A: Broadcast / Matchday, light)
+   Layer 1 PRIMITIVES  →  Layer 2 SEMANTICS.  Components consume semantics only.
+   Dark mode = the single .theme-dark block at the bottom. Nothing else changes.
+   */
+
+.root{
+    /* ---- PRIMITIVES ---- */
+    --navy-900: rgb(11, 27, 58);
+    --navy-800: rgb(16,36, 72);
+    --navy-700: rgb(24,48,92);
+    --ink-900:  rgb(14,23,38);
+    --ink-700:  rgb(43, 58, 82);
+    --ink-500:  rgb(91, 107, 133);
+    --ink-400:  rgb(138,152, 174);
+    --white:    rgb(255,255, 255);
+    --surface-2: rgb(244,246,251);
+    --surface-3: rgb(236,240,247);
+    --line:        rgb(226, 232, 240);
+    --line-strong: rgb(205, 214, 228);
+    --cyan-500: rgb(0,194, 217);
+    --cyan-600: rgb(6,166,190);
+    --cyan-700: rgb(6,132,154);
+    --cyan-050: rgb(230,250, 253);
+    --team-blue:   rgb(45,108,246);
+    --team-purple: rgb(122, 63, 224);
+    --p1-yellow: rgb(255,196,0);
+    --p2-red:    rgb(242,54, 46);
+    --amber:     rgb(245,165,36);
+
+    /* ---- SEMANTICS ---- */
+    --bg:          var(--white);
+    --bg-elevated: var(--surface-2);
+    --bg-sunken:   var(--surface-3);
+    --text:        var(--ink-900);
+    --text-muted:  var(--ink-500);
+    --text-faint:  var(--ink-400);
+    --on-navy:     var(--white);
+    --border:        var(--line);
+    --border-strong: var(--line-strong);
+    --accent:      var(--cyan-500);
+    --accent-2:    var(--cyan-600);
+    --accent-text: var(--cyan-700);
+    --accent-wash: var(--cyan-050);
+    --focus:       var(--cyan-600);
+    --structural:  var(--navy-900);
+    --structural-2: var(--navy-800);
+}
+
+/*
+   DARK MODE — single override block. Add class "theme-dark" to the root element
+   (controller: root.AddToClassList("theme-dark")) and everything re-skins.
+   */
+.root.theme-dark{
+    --bg:          var(--navy-900);
+    --bg-elevated: var(--navy-800);
+    --bg-sunken:   rgb(8,20,44);
+    --text:        rgb(237, 242, 250);
+    --text-muted:  rgb(150,167, 192);
+    --text-faint:  rgb(104, 122, 150);
+    --on-navy:     var(--white);
+    --border:        var(--navy-700);
+    --border-strong: rgb(38,64, 110);
+    --accent:      var(--cyan-500);
+    --accent-text: var(--cyan-500);
+    --accent-wash: rgba(0, 194, 217, 0.12);
+    --structural:  rgb(7,17,38);
+    --structural-2: var(--navy-800);
+}

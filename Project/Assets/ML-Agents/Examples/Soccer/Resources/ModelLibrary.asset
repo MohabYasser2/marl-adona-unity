@@ -1,0 +1,531 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77143dd218056094d9a0b843ddae36a0, type: 3}
+  m_Name: ModelLibrary
+  m_EditorClassIdentifier: 
+  entries:
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 18632335
+    model: {fileID: 5022602860645237092, guid: 848a0a6ee29d0954bb1172f1ee4949c9, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  18.63M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 18631311
+    model: {fileID: 5022602860645237092, guid: 209dc17a15cc0c74e9ccf1858b5288dd, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  18.63M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 18499999
+    model: {fileID: 5022602860645237092, guid: 7f7ca12b0b6f5464091e6b4c8fbba79b, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  18.5M steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 18499999
+    model: {fileID: 5022602860645237092, guid: 8719fb2ad97a51946aefd945a30910c9, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  18.5M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 17999983
+    model: {fileID: 5022602860645237092, guid: e13e1efe254347f4c8be49638e50abb9, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  18M steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 17999983
+    model: {fileID: 5022602860645237092, guid: e6e3288c27252114292f4663d2244a14, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  18M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 17499898
+    model: {fileID: 5022602860645237092, guid: e57a0b78c4bffbe43994f469e1787849, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  17.5M steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 17499898
+    model: {fileID: 5022602860645237092, guid: 530e03a89ecf58e41aa083c13d64371a, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  17.5M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 16999999
+    model: {fileID: 5022602860645237092, guid: 4b03a972a9f1d4342b4a4c2ff95be926, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  17M steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 16999999
+    model: {fileID: 5022602860645237092, guid: 7e4545bb6c91b78459375c8d97b7148a, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  17M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 16499917
+    model: {fileID: 5022602860645237092, guid: 3997e4fd4cc466946af76932313ee25e, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  16.5M steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 16499917
+    model: {fileID: 5022602860645237092, guid: 8a463ed4b50d55441b89b42debd07837, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  16.5M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 15999977
+    model: {fileID: 5022602860645237092, guid: cf781964399569246997a4c39c97e5f2, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  16M steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 15999977
+    model: {fileID: 5022602860645237092, guid: ea66d01da406acc41b777a207c8e17dd, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  16M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 15499941
+    model: {fileID: 5022602860645237092, guid: 8bdcddecef033f04eb1713a43feb99a5, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  15.5M steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 15499941
+    model: {fileID: 5022602860645237092, guid: 93fa0c4ce65e0e943b22e2af2a4e928d, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  15.5M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 14999981
+    model: {fileID: 5022602860645237092, guid: e5810e66ce08c2a4b980c0da7f5cbc24, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  15M steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 14999981
+    model: {fileID: 5022602860645237092, guid: e60543e5984b4354cb047d1a20e87fb3, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  15M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 14499906
+    model: {fileID: 5022602860645237092, guid: 64c57b42ab845f64794b4cef58aa93f7, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  14.5M steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 14499906
+    model: {fileID: 5022602860645237092, guid: 273bfe4e19a4f2b438fdcf299ffe0c7d, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  14.5M steps"
+  - role: 1
+    obs: 2
+    players: 2
+    episode: 9316146
+    model: {fileID: 5022602860645237092, guid: d534ad53f1df9d943990028182301a7a, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Goalie  \xB7  9.32M steps"
+  - role: 1
+    obs: 2
+    players: 2
+    episode: 8999970
+    model: {fileID: 5022602860645237092, guid: 876b142bbd035074ba42b5e566e72127, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Goalie  \xB7  9M steps"
+  - role: 1
+    obs: 2
+    players: 2
+    episode: 8499978
+    model: {fileID: 5022602860645237092, guid: 48b1606f475b16d47b3ef631f15f2f53, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Goalie  \xB7  8.5M steps"
+  - role: 2
+    obs: 1
+    players: 2
+    episode: 8414856
+    model: {fileID: 5022602860645237092, guid: be62f8563ccb2794db73bdb673366174, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Defender  \xB7  8.41M steps"
+  - role: 3
+    obs: 1
+    players: 2
+    episode: 8414856
+    model: {fileID: 5022602860645237092, guid: e8593b3d5c88a134f86b86f00577add0, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Striker  \xB7  8.41M steps"
+  - role: 2
+    obs: 1
+    players: 2
+    episode: 7999977
+    model: {fileID: 5022602860645237092, guid: b87bd737ba20db1488d6b714a83e287f, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Defender  \xB7  8M steps"
+  - role: 3
+    obs: 1
+    players: 2
+    episode: 7999977
+    model: {fileID: 5022602860645237092, guid: 5dead10c34bd33e4a9e4a96509a60a2f, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Striker  \xB7  8M steps"
+  - role: 1
+    obs: 2
+    players: 2
+    episode: 7999967
+    model: {fileID: 5022602860645237092, guid: 19697222390a4284da30f78c4669d031, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Goalie  \xB7  8M steps"
+  - role: 1
+    obs: 2
+    players: 2
+    episode: 7499969
+    model: {fileID: 5022602860645237092, guid: beb8d14d387e6834b8211e361fa2ce0a, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Goalie  \xB7  7.5M steps"
+  - role: 2
+    obs: 1
+    players: 2
+    episode: 7499935
+    model: {fileID: 5022602860645237092, guid: 355e3ce582d180c409a16de4f1b0a85b, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Defender  \xB7  7.5M steps"
+  - role: 3
+    obs: 1
+    players: 2
+    episode: 7499935
+    model: {fileID: 5022602860645237092, guid: 91bbfca211770624ba613d19889be1ef, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Striker  \xB7  7.5M steps"
+  - role: 1
+    obs: 2
+    players: 2
+    episode: 6999976
+    model: {fileID: 5022602860645237092, guid: 1a768205fca0bfb42a747d6f72fe44fe, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Goalie  \xB7  7M steps"
+  - role: 2
+    obs: 1
+    players: 2
+    episode: 6999888
+    model: {fileID: 5022602860645237092, guid: 191da9e892ded1a428a62c6f11e1ff2c, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Defender  \xB7  7M steps"
+  - role: 3
+    obs: 1
+    players: 2
+    episode: 6999888
+    model: {fileID: 5022602860645237092, guid: 43b09d4c91e511a45a4911339e9dd52b, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Striker  \xB7  7M steps"
+  - role: 2
+    obs: 1
+    players: 2
+    episode: 6499988
+    model: {fileID: 5022602860645237092, guid: 8110573bc670f7b4b874b9be87408c7f, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Defender  \xB7  6.5M steps"
+  - role: 3
+    obs: 1
+    players: 2
+    episode: 6499988
+    model: {fileID: 5022602860645237092, guid: b5f7e1128b38027469b078ec559f0646, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Striker  \xB7  6.5M steps"
+  - role: 1
+    obs: 2
+    players: 2
+    episode: 6499971
+    model: {fileID: 5022602860645237092, guid: be96df55d2497e246a64cf5a21d0cc1b, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Goalie  \xB7  6.5M steps"
+  - role: 1
+    obs: 2
+    players: 2
+    episode: 5999978
+    model: {fileID: 5022602860645237092, guid: 721194e774a9a7d4182da9e41a6bc9b2, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Goalie  \xB7  6M steps"
+  - role: 2
+    obs: 1
+    players: 2
+    episode: 5999831
+    model: {fileID: 5022602860645237092, guid: 0d9a9f3c7daa5244faf71b1a84fe89b7, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Defender  \xB7  6M steps"
+  - role: 3
+    obs: 1
+    players: 2
+    episode: 5999831
+    model: {fileID: 5022602860645237092, guid: 131631cbb55f99b43bbca5b29fb1a5f9, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Striker  \xB7  6M steps"
+  - role: 1
+    obs: 2
+    players: 2
+    episode: 5499985
+    model: {fileID: 5022602860645237092, guid: 32c0921b6631e77499d622f022edf653, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Goalie  \xB7  5.5M steps"
+  - role: 2
+    obs: 1
+    players: 2
+    episode: 5499972
+    model: {fileID: 5022602860645237092, guid: c910f938495686d4b86a0aeebd03857d, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Defender  \xB7  5.5M steps"
+  - role: 3
+    obs: 1
+    players: 2
+    episode: 5499972
+    model: {fileID: 5022602860645237092, guid: ea5f05c599a151f438b40beab7a8c176, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Striker  \xB7  5.5M steps"
+  - role: 1
+    obs: 2
+    players: 2
+    episode: 4999986
+    model: {fileID: 5022602860645237092, guid: eea00303f015fba4685789e224208441, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Goalie  \xB7  5M steps"
+  - role: 2
+    obs: 1
+    players: 2
+    episode: 4999714
+    model: {fileID: 5022602860645237092, guid: 4031e7b8a7bb245459ecb89d9dabf1fa, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Defender  \xB7  5M steps"
+  - role: 3
+    obs: 1
+    players: 2
+    episode: 4999714
+    model: {fileID: 5022602860645237092, guid: 114c54f6ab3ed2d478e4da655b596b93, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Striker  \xB7  5M steps"
+  - role: 2
+    obs: 1
+    players: 2
+    episode: 4499988
+    model: {fileID: 5022602860645237092, guid: 8b5a8130e68020544b0e178b5ec7b011, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Defender  \xB7  4.5M steps"
+  - role: 3
+    obs: 1
+    players: 2
+    episode: 4499988
+    model: {fileID: 5022602860645237092, guid: c027ae8eaf5bfeb47b9539b68330c9fe, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Striker  \xB7  4.5M steps"
+  - role: 1
+    obs: 1
+    players: 2
+    episode: 4207428
+    model: {fileID: 5022602860645237092, guid: 8cecf4ab634d72043a3fb1a98404233d, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Goalie  \xB7  4.21M steps"
+  - role: 2
+    obs: 1
+    players: 2
+    episode: 3999996
+    model: {fileID: 5022602860645237092, guid: a6d82e1d2a78076488602230d9d760b9, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Defender  \xB7  4M steps"
+  - role: 3
+    obs: 1
+    players: 2
+    episode: 3999996
+    model: {fileID: 5022602860645237092, guid: febfc2883bc97ca4ab5533e0d7e1cfd5, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Striker  \xB7  4M steps"
+  - role: 1
+    obs: 1
+    players: 2
+    episode: 3999970
+    model: {fileID: 5022602860645237092, guid: 4bdc3f044ba61104b9298e66eeab20d1, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Goalie  \xB7  4M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 3499972
+    model: {fileID: 5022602860645237092, guid: e90746bfbb7c374438a04fd6575d01b5, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  3.5M steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 3499972
+    model: {fileID: 5022602860645237092, guid: edca60dd0ca292b419c5f360094b7d75, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  3.5M steps"
+  - role: 1
+    obs: 1
+    players: 2
+    episode: 3499944
+    model: {fileID: 5022602860645237092, guid: a0780a89aabdbca43bd31c41c385f4a8, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Goalie  \xB7  3.5M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 2999958
+    model: {fileID: 5022602860645237092, guid: 6f4c5d19dec11c6439d9b38078d70e92, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  3M steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 2999958
+    model: {fileID: 5022602860645237092, guid: 688f619736faa2446a53a35511114332, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  3M steps"
+  - role: 1
+    obs: 1
+    players: 2
+    episode: 2999813
+    model: {fileID: 5022602860645237092, guid: b0b5b469e267e364dab57544af87208e, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Goalie  \xB7  3M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 2499992
+    model: {fileID: 5022602860645237092, guid: 15990dfe94aa37347b76e038ceee81bc, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  2.5M steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 2499992
+    model: {fileID: 5022602860645237092, guid: ba6e711b9e3add7489c89477deece664, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  2.5M steps"
+  - role: 1
+    obs: 1
+    players: 2
+    episode: 2499675
+    model: {fileID: 5022602860645237092, guid: e17b1814cebce6f4fa7b64fd90240190, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Goalie  \xB7  2.5M steps"
+  - role: 1
+    obs: 1
+    players: 2
+    episode: 1999998
+    model: {fileID: 5022602860645237092, guid: 30f09862563dc04478adf296e4abc520, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Goalie  \xB7  2M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 1999993
+    model: {fileID: 5022602860645237092, guid: 25d2c6d1051b3ff418913abd9741bc0f, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  2M steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 1999993
+    model: {fileID: 5022602860645237092, guid: 7b14ba7c9a298b141a5cd1159bb0a176, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  2M steps"
+  - role: 1
+    obs: 2
+    players: 2
+    episode: 1999974
+    model: {fileID: 5022602860645237092, guid: 24cbd6f72a5599a4290cf6f350626f42, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Goalie  \xB7  2M steps"
+  - role: 0
+    obs: 2
+    players: 1
+    episode: 1797852
+    model: {fileID: 5022602860645237092, guid: 54d14e8b174d661428dd6a1b497208f1, type: 3}
+    display: "2v2  \xB7  PO  \xB7  Team  \xB7  1.8M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 1499993
+    model: {fileID: 5022602860645237092, guid: 805ccd7d300ed5845908ef00f89a54c8, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  1.5M steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 1499993
+    model: {fileID: 5022602860645237092, guid: 4814ddf18c1de1c45a32a6c9851a5f1b, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  1.5M steps"
+  - role: 1
+    obs: 2
+    players: 2
+    episode: 1499979
+    model: {fileID: 5022602860645237092, guid: d4e5b7c8b84e79645b9deff4189df6de, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Goalie  \xB7  1.5M steps"
+  - role: 1
+    obs: 1
+    players: 2
+    episode: 1499808
+    model: {fileID: 5022602860645237092, guid: 4de46cc034dd46a40ae680883bce5abb, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Goalie  \xB7  1.5M steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 999990
+    model: {fileID: 5022602860645237092, guid: 953ef6a5963b2644d905a534b1b242c2, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  1000k steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 999990
+    model: {fileID: 5022602860645237092, guid: 35f53e67e4775164a8ecbaa3f8292729, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  1000k steps"
+  - role: 1
+    obs: 2
+    players: 2
+    episode: 999987
+    model: {fileID: 5022602860645237092, guid: 2f7e44a254d50984f906486f149b3a7a, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Goalie  \xB7  1000k steps"
+  - role: 1
+    obs: 1
+    players: 2
+    episode: 999977
+    model: {fileID: 5022602860645237092, guid: f1ab56d80250fc34bb0508ce5b9d8352, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Goalie  \xB7  1000k steps"
+  - role: 1
+    obs: 2
+    players: 2
+    episode: 499975
+    model: {fileID: 5022602860645237092, guid: 1415a95f79bb7794f97a91c58539795f, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Goalie  \xB7  500k steps"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 499947
+    model: {fileID: 5022602860645237092, guid: 68653075038b63d45a646d43795a0152, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  499.9k steps"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 499947
+    model: {fileID: 5022602860645237092, guid: 62bdb0b58d6b15246b23b16438779ab6, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  499.9k steps"
+  - role: 1
+    obs: 1
+    players: 2
+    episode: 499641
+    model: {fileID: 5022602860645237092, guid: e1cfbe605e931f2468f3a0da5da90da1, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Goalie  \xB7  499.6k steps"
+  - role: 0
+    obs: 1
+    players: 1
+    episode: 1
+    model: {fileID: 5022602860645237092, guid: 7c988f608d594ba42b07cf6962bc4222, type: 3}
+    display: "2v2  \xB7  FO  \xB7  Team  \xB7  ep1"
+  - role: 0
+    obs: 2
+    players: 1
+    episode: 1
+    model: {fileID: 5022602860645237092, guid: d55cdb921c2a54f41b83e8f2191bbf4f, type: 3}
+    display: "2v2  \xB7  PO  \xB7  Team  \xB7  ep1"
+  - role: 2
+    obs: 1
+    players: 2
+    episode: 1
+    model: {fileID: 5022602860645237092, guid: 6a0a16143edb0fa44a2237cd7c109a52, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Defender  \xB7  ep1"
+  - role: 1
+    obs: 1
+    players: 2
+    episode: 1
+    model: {fileID: 5022602860645237092, guid: 2510f9e65a2dcbe45acaf27d40efce36, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Goalie  \xB7  ep1"
+  - role: 3
+    obs: 1
+    players: 2
+    episode: 1
+    model: {fileID: 5022602860645237092, guid: 1e6cc32cc249d234dbaea83fc10f569d, type: 3}
+    display: "5v5  \xB7  FO  \xB7  Striker  \xB7  ep1"
+  - role: 2
+    obs: 2
+    players: 2
+    episode: 1
+    model: {fileID: 5022602860645237092, guid: f36c1952cc0e57e41a7ebd4f9a9c4503, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Defender  \xB7  ep1"
+  - role: 1
+    obs: 2
+    players: 2
+    episode: 1
+    model: {fileID: 5022602860645237092, guid: 0d6cb21cf092e184dbfc554d8cfb8c4a, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Goalie  \xB7  ep1"
+  - role: 3
+    obs: 2
+    players: 2
+    episode: 1
+    model: {fileID: 5022602860645237092, guid: fa62243474862f74aaf67395c4f2a1d9, type: 3}
+    display: "5v5  \xB7  PO  \xB7  Striker  \xB7  ep1"
